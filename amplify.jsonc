@@ -26,7 +26,9 @@
               "name": "Auth0",
               "clientId": "Xvofdu7jpSV6nIj1Ae4klxEEg8pocIzy",
               "clientSecret": "${env:AUTH0_CLIENT_SECRET}",
-              "discoveryUrl": "https://demo-showcase.us.auth0.com/.well-known/openid-configuration",
+              "authorizationUrl": "https://demo-showcase.us.auth0.com/authorize",
+              "tokenUrl": "https://demo-showcase.us.auth0.com/oauth/token",
+              "userInfoUrl": "https://demo-showcase.us.auth0.com/userinfo",
               "scopes": [
                 "openid",
                 "profile",

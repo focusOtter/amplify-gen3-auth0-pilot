@@ -36,6 +36,37 @@
               ]
             }
           ]
+        },
+        "twoFactor": {
+          "enabled": true,
+          "otp": {
+            "enabled": true
+          }
+        },
+        "magicLink": {
+          "enabled": true
+        },
+        "emailOtp": {
+          "enabled": true
+        },
+        "passkey": {
+          "enabled": true
+        }
+      },
+      "emailVerification": {
+        "sendOnSignUp": true
+      },
+      "account": {
+        "accountLinking": {
+          "enabled": true,
+          "trustedProviders": [
+            "auth0"
+          ]
+        }
+      },
+      "platform": {
+        "hostedUi": {
+          "enabled": true
         }
       }
     }

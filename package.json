@@ -13,9 +13,12 @@
     "@aws-amplifygen3/backend-client-js": "^1.0.0",
     "@aws-amplifygen3/db-js": "^1.0.0",
     "@aws-amplifygen3/postgrest-js": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "mcp-handler": "^2.5.0",
     "next": "16.5.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",

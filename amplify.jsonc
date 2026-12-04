@@ -17,6 +17,24 @@
       ],
       "emailAndPassword": {
         "enabled": true
+      },
+      "plugins": {
+        "genericOAuth": {
+          "providers": [
+            {
+              "providerId": "auth0",
+              "name": "Auth0",
+              "clientId": "Xvofdu7jpSV6nIj1Ae4klxEEg8pocIzy",
+              "clientSecret": "${env:AUTH0_CLIENT_SECRET}",
+              "discoveryUrl": "https://demo-showcase.us.auth0.com/.well-known/openid-configuration",
+              "scopes": [
+                "openid",
+                "profile",
+                "email"
+              ]
+            }
+          ]
+        }
       }
     }
   }

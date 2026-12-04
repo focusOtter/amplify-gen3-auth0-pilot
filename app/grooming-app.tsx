@@ -76,6 +76,20 @@ function AuthForm({ onSignedIn }: { onSignedIn: () => void }) {
       </button>
       <button
         type="button"
+        className="rounded border border-zinc-400 px-4 py-2"
+        onClick={async () => {
+          const { data, error } = await backend.auth.signIn.oauth2({
+            providerId: "auth0",
+            callbackURL: window.location.origin,
+          });
+          if (error) setError(error.message);
+          else if (data?.url) window.location.href = data.url;
+        }}
+      >
+        Sign in with Auth0
+      </button>
+      <button
+        type="button"
         className="text-sm text-teal-700 underline"
         onClick={() => setMode(mode === "signIn" ? "signUp" : "signIn")}
       >

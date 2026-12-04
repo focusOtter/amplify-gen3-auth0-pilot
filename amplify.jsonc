@@ -13,7 +13,8 @@
     "auth": {
       "appName": "Anna's Dog Grooming",
       "trustedOrigins": [
-        "http://localhost:3000"
+        "http://localhost:3000",
+        "https://amplify-gen3-auth0-pilot.amplify.app"
       ],
       "emailAndPassword": {
         "enabled": true

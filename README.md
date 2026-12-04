@@ -13,6 +13,10 @@ aws amplifygen3 local run
 
 This starts the local backend (auth, Postgres, data API) in Docker, applies `migrations/`, and runs `next dev` on http://localhost:3000 with `AMPLIFY_BACKEND_URL` and `AMPLIFY_BACKEND_PUBLISHABLE_KEY` set. Sign-up emails are caught by Mailpit at http://localhost:8025.
 
+## Build
+
+`next build` prerenders the page, so it needs `AMPLIFY_BACKEND_URL` and `AMPLIFY_BACKEND_PUBLISHABLE_KEY` in the environment (`next.config.ts` exposes them to the browser as `NEXT_PUBLIC_*`).
+
 ## Deploy
 
 ```bash

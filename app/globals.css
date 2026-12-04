@@ -24,3 +24,12 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@layer components {
+  .input {
+    @apply rounded border border-zinc-300 px-3 py-2;
+  }
+  .btn {
+    @apply rounded bg-teal-700 px-4 py-2 font-medium text-white hover:bg-teal-800;
+  }
+}
